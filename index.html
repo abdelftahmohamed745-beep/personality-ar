@@ -50,7 +50,7 @@
   .back{border:0;background:transparent;color:var(--dim);font-family:inherit;font-size:12px;cursor:pointer;padding:8px 4px;display:inline-flex;align-items:center;gap:5px}
   .back svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-  .result{position:fixed;inset:0;z-index:20;background:linear-gradient(180deg,#fff8ef,#f6ece0);display:none;flex-direction:column;overflow-y:auto}
+  .result{position:fixed;inset:0;z-index:20;background:linear-gradient(180deg,#fff8ef,#f6ece0);display:none;flex-direction:column;justify-content:center;overflow-y:auto}
   .result.show{display:flex;animation:fade .4s ease both}
   @keyframes fade{from{opacity:0}to{opacity:1}}
   .res-head{padding:calc(var(--pad) + env(safe-area-inset-top) + 6px) var(--pad) 0;text-align:center}
